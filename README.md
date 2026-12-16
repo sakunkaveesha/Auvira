@@ -44,7 +44,7 @@ Open http://127.0.0.1:8000/docs to try the API. Run the tests with `pytest -v`.
 - [x] Step 0.1 Backend skeleton with mock data and tests
 - [ ] Step 0.2 Flutter skeleton with Firebase login
 - [ ] Step 0.3 App connected to the backend
-- [ ] Step 1 Music emotion model (DEAM)
+- [x] Step 1 Music emotion model (DEAM)
 - [ ] Step 2 Text emotion model (GoEmotions)
 - [ ] Step 3 Jamendo catalogue and labelling
 - [ ] Step 4 Playlist engine and personalisation
