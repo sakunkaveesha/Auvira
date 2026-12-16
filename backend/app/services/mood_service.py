@@ -1,7 +1,7 @@
 """Mood analysis (mock version).
 
 Step 0: simple keyword matching so the app has realistic answers.
-Lessons 6-7: this function will call the fine-tuned DistilBERT model and
+Step 2: this function will call the fine-tuned DistilBERT model and
 map its emotions to valence/arousal. The function signature stays the
 same, so the API route and the Flutter app will not need to change.
 """

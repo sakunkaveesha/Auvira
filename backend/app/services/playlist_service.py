@@ -9,8 +9,9 @@ How this version works:
   3. Put 5 evenly spaced points on that line (step 1 = user's mood, step 5 = target).
   4. For each point, choose the closest song that is not already used.
 
-Lessons 10-12 will improve this (real Jamendo catalogue, personalisation
-from likes/skips, and the hidden random-calm mode for the user study).
+Step 4 of the roadmap extends this with the real Jamendo catalogue,
+personalisation from likes/skips, and the random-calm baseline mode used in
+the user evaluation.
 """
 from app.schemas import Activity, PlaylistResponse, Song, TargetMood
 from app.services.mock_data import MOCK_SONGS

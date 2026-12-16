@@ -1,8 +1,9 @@
 """API tests for the Step 0 skeleton.
 
 Run from the backend folder:   pytest -v
-These tests cover normal cases AND edge cases (blank text, bad values),
-which the module brief asks for under "Functionality".
+These tests cover normal cases and edge cases (blank text, out-of-range
+values, unknown options) to confirm invalid input is rejected with a 422
+response instead of causing a server error.
 """
 from fastapi.testclient import TestClient
 

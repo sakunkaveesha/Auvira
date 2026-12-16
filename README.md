@@ -15,7 +15,7 @@ PUSL3190 Computing Project · Sakun Arachchi (10965445) · Supervisor: Ms. Thisa
 | Folder | Contents |
 |---|---|
 | `backend/` | Python FastAPI service: mood analysis, playlist engine, feedback |
-| `mobile/` | Flutter app (added in Lesson 0.2) |
+| `mobile/` | Flutter app (added in Step 0.2) |
 | `ml/` | Model training notebooks (Google Colab): DEAM music emotion model, GoEmotions text model |
 | `docs/` | API contract, weekly log, design notes |
 

@@ -2,8 +2,8 @@
 
 These songs and emotion rules are placeholders. They let the Flutter app
 be built and tested before the real models exist:
-  - MOCK_SONGS     -> replaced by Jamendo songs labelled by the MER model (Lesson 9)
-  - MOOD_RULES     -> replaced by the DistilBERT emotion model (Lessons 6-7)
+  - MOCK_SONGS     -> replaced by Jamendo songs labelled by the MER model (Step 3)
+  - MOOD_RULES     -> replaced by the DistilBERT emotion model (Step 2)
 Values use the Auvira scale: valence and arousal from 0.0 to 1.0.
 """
 

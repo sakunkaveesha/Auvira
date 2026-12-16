@@ -25,7 +25,7 @@ Supervisor contact:
 Done:
 - Finalised the UI design (32 screens) and renamed the app from Mellow to Auvira.
 - Removed research-study and university references from the app UI; study questionnaires will use a separate Google Form.
-- Reviewed the PUSL3190 assessment brief and listed what is needed for a first-class result.
+- Reviewed the PUSL3190 assessment brief and mapped its requirements to the project plan.
 - Chose the development approach: skeleton first, then AI models and Flutter screens in parallel (iterative/incremental).
 - Built the backend skeleton (FastAPI, mock endpoints, automated tests).
 

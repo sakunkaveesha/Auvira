@@ -82,7 +82,7 @@ Response
 
 ### Planned changes
 - All endpoints will require a Firebase ID token (`Authorization: Bearer <token>`).
-- `/mood/analyze` will use the DistilBERT model (Lessons 6-7).
+- `/mood/analyze` will use the DistilBERT model (Step 2).
 - `/playlist` will use the labelled Jamendo catalogue, personalisation and the
-  hidden study order setting (Lessons 9-12). Songs will include `audio_url`,
+  random-calm baseline mode for the user evaluation (Steps 3-4). Songs will include `audio_url`,
   `image_url` and licence/attribution fields.
