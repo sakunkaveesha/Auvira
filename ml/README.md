@@ -6,7 +6,7 @@ Google Colab notebooks for training and evaluating the models.
 |---|---|---|---|
 | `01_deam_explore.ipynb` | Step 1 | Load DEAM and explore valence/arousal | Done |
 | `02_audio_features.ipynb` | Step 1 | Extract audio features with librosa | Done |
-| `03_mer_models.ipynb` | Step 1 | Compare music emotion models with cross-validation | In progress |
+| `03_mer_models.ipynb` | Step 1 | Compare music emotion models with cross-validation | Done |
 | `04_mer_tuning.ipynb` | Step 1 | Tune the selected models, evaluate on the held-out test set and export them | Planned |
 | `05_goemotions.ipynb` | Step 2 | Fine-tune DistilBERT and map emotions to valence/arousal | Planned |
 
