@@ -1,0 +1,37 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------- Secrets (never commit these) ----------
+.env
+*.env
+*serviceAccount*.json
+*firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+# ---------- ML data and large files ----------
+# Datasets (DEAM, GoEmotions) and audio stay out of GitHub:
+# they are large and have their own licences.
+ml/data/
+ml/models/
+*.wav
+*.mp3
+*.npz
+*.pt
+*.safetensors
+
+# ---------- Flutter (the mobile folder also gets its own .gitignore) ----------
+mobile/build/
+mobile/.dart_tool/
+
+# ---------- Editors and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
