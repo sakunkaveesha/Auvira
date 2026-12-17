@@ -9,7 +9,7 @@ Google Colab notebooks for training and evaluating the models.
 | `03_mer_models.ipynb` | Step 1 | Compare music emotion models with cross-validation | Done |
 | `04_mer_tuning.ipynb` | Step 1 | Tune the selected models, evaluate on the held-out test set and export them | Done |
 | `05_text_explore.ipynb` | Step 2 | Explore GoEmotions, map emotions to valence/arousal and train a baseline | Done |
-| `06_text_model.ipynb` | Step 2 | Fine-tune DistilBERT, evaluate it on the test set and export it | Planned |
+| `06_text_model.ipynb` | Step 2 | Fine-tune DistilBERT, evaluate it on the test set and export it | Done |
 
 Notebooks 01–04 form the music emotion recognition (MER) pipeline, numbered "Step 1 of 4" to "Step 4 of 4" inside
 the notebooks. Notebooks 05–06 form the text emotion pipeline ("Step 1 of 2" and "Step 2 of 2").
