@@ -46,6 +46,6 @@ Open http://127.0.0.1:8000/docs to try the API. Run the tests with `pytest -v`.
 - [ ] Step 0.3 App connected to the backend
 - [x] Step 1 Music emotion model (DEAM)
 - [x] Step 2 Text emotion model (GoEmotions)
-- [ ] Step 3 Jamendo catalogue and labelling
+- [x] Step 3 Jamendo catalogue and labelling
 - [ ] Step 4 Playlist engine and personalisation
 - [ ] Step 5 Real models connected, testing, CI
